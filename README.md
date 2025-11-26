@@ -1,4 +1,4 @@
-# ecommerce (Expo + React Native)
+# Boilerplate App (Expo + React Native)
 
 This repository contains a simple starter app built with Expo and React Native. It uses Expo Router for file-based routing and NativeWind/Tailwind for styling.
 
